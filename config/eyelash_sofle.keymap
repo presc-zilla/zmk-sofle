@@ -74,7 +74,7 @@
 &kp C_MUTE    &bt BT_SEL 0     &bt BT_SEL 1    &bt BT_SEL 2     &bt BT_SEL 3                    &bt BT_SEL 4       &mkp LCLK        &trans           &trans           &trans      &to 0      &trans
             >;
 
-            display-name = "FN";
+            display-name = "CONFIG";
             sensor-bindings = <&scroll_encoder>;
         };
 
@@ -86,6 +86,8 @@
 &kp LCTRL  &kp Z   &kp X   &kp C   &kp V      &kp B        &trans  &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &kp RSHFT
 &trans     &kp M   &kp I   &kp P   &kp LSHFT  &kp SPACE    &trans  &trans  &trans  &trans     &trans   &trans
             >;
+
+            label = "GGS";
         };
     };
 };
