@@ -63,9 +63,9 @@ layers:
   - {t: '[', s: '{'}
   - {t: ']', s: '}'}
   - {t: '=', s: +}
-  - {t: FN, h: toggle}
+  - {t: CONFIG, h: toggle}
   - {t: GGS, h: toggle}
-  FN:
+  CONFIG:
   - {t: '$$mdi:transfer$$', type: trans}
   - F1
   - F2
